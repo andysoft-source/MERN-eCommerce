@@ -31,11 +31,11 @@ Note: Please be aware that Render's free tier will automatically shut down after
 2. Clone the forked repository to your local machine
 
 ```bash
-git clone https://github.com/your-username/MERN-eCommerce.git
+git clone https://github.com/andy-soft-hub/MERN-Ecommorce.git
 ```
 
 ```bash
-cd MERN-eCommerce
+cd MERN-Ecommorce
 ```
 
 3. Create a MongoDB database and obtain your MongoDB URI from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
@@ -110,15 +110,15 @@ npm run data:destroy
 
 - **Live Admin Dashboard Login:**: [https://mern-shop-abxs.onrender.com/admin/login](https://mern-shop-abxs.onrender.com/admin/login)
 
-  - Email: admin@admin.com
+  - Email: andychan93330@gmail.com
   - Password: admin123
 
 - **Live Customer Logins:**: [https://mern-shop-abxs.onrender.com/login](https://mern-shop-abxs.onrender.com/login)
-  - John Doe
-    - Email: john@email.com
+  - andy
+    - Email: andychan93330@gmail.com
     - Password: john123
-  - Alice Smith
-    - Email: alice@email.com
+  - andy
+    - Email: andychan93330@gmail.com
     - Password: alice123
 
 Feel free to explore and customize this eCommerce platform for your specific needs. Happy coding🤩!
@@ -134,13 +134,13 @@ We welcome and appreciate contributions from the community to enhance and improv
 2. Clone the forked repository to your local machine:
 
    ```bash
-   git clone https://github.com/your-username/MERN-eCommerce.git
+   git clone https://github.com/andy-soft-hub/MERN-Ecommorce.git
    ```
 
 3. Navigate to the project directory:
 
    ```bash
-   cd MERN-eCommerce
+   cd MERN-Ecommorce
    ```
 
 4. Create a new branch for your contributions:
